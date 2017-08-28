@@ -4,10 +4,10 @@ This user manual is meant for anyone wishing to use the *Levels Debugger Ruby* w
 
 To follow this guide, you will need the following:
 
-* A computer running either Windows 7 or later, Ubuntu 16.04 LTS or later or OS X 10.10 Yosemite or later.
+* A computer running either Windows 7 or later, Ubuntu 16.04 LTS or later or macOS 10.10 or later.
 * Access to the internet and a web browser to download software.
 
-The *Levels Debugger Ruby* was designed to be used with the *levels framework* and the programming language Ruby. This requires the [`levels`](https://github.com/lakrme/atom-levels) and [`levels-language-ruby`](https://github.com/lakrme/atom-levels-language-ruby) Atom packages (more on that later) as well as a current Ruby installation. If you do not have Ruby installed on your computer, please install one before continuing with this guide. The latest version of Ruby can be downloaded [here](https://www.ruby-lang.org/en/downloads).
+The *Levels Debugger Ruby* was designed to be used with the *levels framework* and the programming language Ruby. This requires the [`levels`](https://github.com/lakrme/atom-levels) and [`levels-language-ruby`](https://github.com/lakrme/atom-levels-language-ruby) Atom packages (more on that later) as well as a current Ruby installation. If you do not have Ruby installed on your computer, please install it before continuing with this guide. The latest version of Ruby can be downloaded [here](https://www.ruby-lang.org/en/downloads).
 
 ## Installing Atom and a Java Runtime Environment
 
@@ -39,7 +39,7 @@ The following image shows the debugger view during a debugging session. Below th
 
 ![Levels Debugger Ruby](https://user-images.githubusercontent.com/26176396/29485449-4bd911a2-84d2-11e7-8b63-9055307246e7.png)
 
-You can debug code written on the levels 1 through 3 of the `levels-language-ruby` package. For testing purposes, you can use the following program, which recursively calculates the factorial of a number.
+You can debug code written on the levels 1 through 3 of the `levels-language-ruby` package. For testing purposes, you can use the following program, which recursively calculates the factorial of a number:
 
 ```ruby
 # Language: Ruby, Level: Level 3
@@ -115,7 +115,7 @@ Should you encounter an error or unexpected behavior while using the debugger, y
 
 **Restart Atom and/or your computer:** If you encounter an error, please consider restarting Atom and/or your computer and trying again. If the error persists, read on.
 
-**Ensure a Java 8 compliant JRE is installed:** As described above, a Java 8 compliant Java Runtime Environment (JRE) is required to run the debugger. Please ensure that you have a working Java 8 compliant JRE installed by opening a command prompt (on Windows) or a terminal (on Ubuntu or macOS) and typing `java -version`. Note that Java 8 may sometimes be referred to as Java 1.8, i.e. `java version 1.8.0_144` denotes Java 8, patch level 144. If you're using macOS and running `java -version` returns a message informing you that a JDK is required, please install a JDK as described above.
+**Ensure a Java 8 compliant JRE is installed:** As described above, a Java 8 compliant Java Runtime Environment (JRE) is required to run the debugger. Please ensure that you have a working Java 8 compliant JRE installed by opening a command prompt (on Windows) or a terminal (on Ubuntu or macOS) and typing `java -version`. Note that Java 8 may sometimes be referred to as Java 1.8, i.e. `java version 1.8.0_144` denotes Java 8 Update 144. If you're using macOS and running `java -version` returns a message informing you that a JDK is required, please install a JDK as described above.
 
 **Ensure TCP connections are allowed:** The debugger uses the TCP protocol to communicate with the Atom GUI and the Ruby runtime. If you have a firewall installed, such as the Windows firewall, ensure that it allows TCP connections from your computer (`localhost`) to your computer on TCP ports 59599 and 59598.
 
