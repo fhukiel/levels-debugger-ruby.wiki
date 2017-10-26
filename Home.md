@@ -29,11 +29,11 @@ Please be patient while the package installs. If you do not have the `levels-lan
 
 The debugger view can be toggled by selecting *Packages* → *Levels Debugger Ruby* → *Toggle Debugger View*. By default, it will be displayed on the right, but it can also be moved to the left. On the top of the debugger view you'll see a status message informing you about the current status of the debugger. Status messages are color coded in the following way:
 
-* Red - The debugger cannot be used on this level or this language is not supported.
-* Blue - The debugger is not running, but is available on this level.
-* Yellow - The debugger is waiting for you to step to the next instruction.
-* Green - The program being debugged is busy, e.g. because a long running calculation is in progress or because it is waiting for input.
-* Purple - The debugger has exhausted all available replay information, thereby ending the replay.
+* **Red** - The debugger cannot be used on this level or this language is not supported.
+* **Blue** - The debugger is not running, but is available on this level.
+* **Yellow** - The debugger is waiting for you to step to the next instruction.
+* **Green** - The program being debugged is busy, e.g. because a long running calculation is in progress or because it is waiting for input.
+* **Purple** - The debugger has exhausted all available replay information, thereby ending the replay.
 
 The following image shows the debugger view during a debugging session. Below the status message you'll find the control buttons, which will be covered in the following sections. Directly beneath the controls are the table of *Defined Variables* and the *Call Stack*. You can resize the debugger view by placing the cursor on the left of the pane and dragging it left or right.
 
@@ -59,7 +59,7 @@ puts("Result: " + result.to_s);
 
 ### Starting and stopping
 
-To start the debugger, open a `.lrb` file, write a program and then click *Start Debugging*. You may be prompted by your firewall about allowing incoming TCP connections on port 59599 and 59598. These ports are used by the debugger to communicate with the Atom GUI and the program to be debugged. These connections are used only locally, they do not require internet access. Allow these connections in order to use the debugger. Once the TCP connections have been established, the debugger's status will change from stopped (blue) to waiting (yellow).
+To start the debugger, open a `.lrb` file, write a program and then click *Start Debugging*. You may be prompted by your firewall about allowing incoming TCP connections on port 59598 and 59599. These ports are used by the debugger to communicate with the Atom GUI and the program to be debugged. These connections are used only locally, they do not require internet access. Allow these connections in order to use the debugger. Once the TCP connections have been established, the debugger's status will change from stopped (blue) to waiting (yellow).
 
 To stop the debugger, click *Stop Debugging*. This will terminate the program being debugged as well.
 
@@ -117,7 +117,7 @@ Should you encounter an error or unexpected behavior while using the debugger, y
 
 **Ensure a Java 8 compliant JRE is installed:** As described above, a Java 8 compliant Java Runtime Environment (JRE) is required to run the debugger. Please ensure that you have a working Java 8 compliant JRE installed by opening a command prompt (on Windows) or a terminal (on Ubuntu or macOS) and typing `java -version`. Note that Java 8 may sometimes be referred to as Java 1.8, i.e. `java version 1.8.0_144` denotes Java 8 Update 144. If you're using macOS and running `java -version` returns a message informing you that a JDK is required, please install a JDK as described above.
 
-**Ensure TCP connections are allowed:** The debugger uses the TCP protocol to communicate with the Atom GUI and the Ruby runtime. If you have a firewall installed, such as the Windows firewall, ensure that it allows TCP connections from your computer (`localhost`) to your computer on TCP ports 59599 and 59598.
+**Ensure TCP connections are allowed:** The debugger uses the TCP protocol to communicate with the Atom GUI and the Ruby runtime. If you have a firewall installed, such as the Windows firewall, ensure that it allows TCP connections from your computer (`localhost`) to your computer on TCP ports 59598 and 59599.
 
 **Stop debugger process:** If you have successfully used the debugger in the past but it doesn't start anymore, then the debugger process may have gone into an undefined state. To stop the debugger process, you must stop the Java Virtual Machine (JVM) running the debugger. This will be a process named `java`. To stop it, use the Task Manager (on Windows), System Monitor (on Ubuntu) or Activity Monitor (on macOS). Select the `java` process and choose *end task*, *kill* or *force quit* to end the process. Then try launching the debugger again. If you're unsure about how to stop a process on your computer, you can also reboot your computer to stop the process.
 
