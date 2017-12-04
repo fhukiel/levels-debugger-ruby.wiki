@@ -37,7 +37,7 @@ The debugger view can be toggled by selecting *Packages* → *Levels Debugger Ru
 
 The following image shows the debugger view during a debugging session. Below the status message you'll find the control buttons, which will be covered in the following sections. Directly beneath the controls are the table of *Defined Variables* and the *Call Stack*. You can resize the debugger view by placing the cursor on the left of the pane and dragging it left or right.
 
-![Levels Debugger Ruby](https://user-images.githubusercontent.com/26176396/29485449-4bd911a2-84d2-11e7-8b63-9055307246e7.png)
+![Levels Debugger Ruby](https://user-images.githubusercontent.com/26176396/33531533-9c6f21b4-d88e-11e7-9b64-45f0cc4fd74d.png)
 
 You can debug code written on the levels 1 through 3 of the `levels-language-ruby` package. For testing purposes, you can use the following program, which recursively calculates the factorial of a number:
 
