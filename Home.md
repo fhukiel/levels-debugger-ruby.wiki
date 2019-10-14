@@ -115,7 +115,7 @@ Should you encounter an error or unexpected behavior while using the debugger, y
 
 **Restart Atom and/or your computer:** If you encounter an error, please consider restarting Atom and/or your computer and trying again. If the error persists, read on.
 
-**Ensure a Java 8 compliant JRE is installed:** As described above, a Java 8 compliant Java Runtime Environment (JRE) is required to run the debugger. Please ensure that you have a working Java 8 compliant JRE installed by opening a command prompt (on Windows) or a terminal (on Ubuntu or macOS) and typing `java -version`. Note that Java 8 may sometimes be referred to as Java 1.8, i.e. `java version 1.8.0_191` denotes Java 8 Update 191. If you're using macOS and running `java -version` returns a message informing you that a JDK is required, please install a JDK as described above.
+**Ensure a Java 8 compliant JRE is installed:** As described above, a Java 8 compliant Java Runtime Environment (JRE) is required to run the debugger. Please ensure that you have a working Java 8 compliant JRE installed by opening a command prompt (on Windows) or a terminal (on Ubuntu or macOS) and typing `java -version`. Note that Java 8 may sometimes be referred to as Java 1.8, i.e. `java version 1.8.0_221` denotes Java 8 Update 221. If you're using macOS and running `java -version` returns a message informing you that a JDK is required, please install a JDK as described above.
 
 **Ensure TCP connections are allowed:** The debugger uses the TCP protocol to communicate with the Atom GUI and the Ruby runtime. If you have a firewall installed, such as the Windows firewall, ensure that it allows TCP connections from your computer (`localhost`) to your computer on TCP ports 59598 and 59599.
 
